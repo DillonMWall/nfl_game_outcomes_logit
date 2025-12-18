@@ -45,5 +45,10 @@ docs/
 # translation temp files
 po/*~
 
+data/
+*.csv
+*_outcome_predictions.csv
+.DS_Store
+
 # RStudio Connect folder
 rsconnect/
